@@ -24,7 +24,7 @@
   <!-- Frameworks & System Trees -->
   <project name="android_frameworks_base" path="frameworks/base" remote="aditya" revision="lineage-24.0" />
   <project name="android_frameworks_hardware_interfaces" path="frameworks/hardware/interfaces" remote="fmiui" revision="lineage-24.0" />
-  <project name="android_system_sepolicy" path="system/sepolicy" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_system_sepolicy" path="system/sepolicy" remote="aditya" revision="lineage-24.0" />
   <project name="android_system_tools_hidl" path="system/tools/hidl" remote="fmiui" revision="lineage-24.0" />
   <project name="android_system_vold" path="system/vold" remote="fmiui" revision="lineage-24.0" />
 
