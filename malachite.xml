@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="fmiui" fetch="https://github.com/FMIUI" />
+
+  <!-- Upstream projects to replace -->
+  <remove-project name="crdroidandroid/android_frameworks_base" />
+  <remove-project name="crdroidandroid/android_system_sepolicy" />
+  <remove-project name="crdroidandroid/android_system_vold" />
+  <remove-project name="platform/external/skia" />
+  <remove-project name="platform/system/tools/hidl" />
+  <remove-project name="LineageOS/android_external_dng_sdk" />
+  <remove-project name="LineageOS/android_external_libjxl" />
+  <remove-project name="LineageOS/android_frameworks_hardware_interfaces" />
+
+  <!-- FMIUI Device & Hardware Trees -->
+  <project name="android_device_xiaomi_malachite" path="device/xiaomi/malachite" remote="fmiui" revision="lineage-24.0" />
+  <project name="proprietary_vendor_xiaomi_malachite" path="vendor/xiaomi/malachite" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_device_xiaomi_malachite-kernel" path="device/xiaomi/malachite-kernel" remote="fmiui" revision="lineage-23.2" />
+  <project name="android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_hardware_dolby" path="hardware/dolby" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_hardware_mediatek" path="hardware/mediatek" remote="fmiui" revision="lineage-24.0" />
+
+  <!-- FMIUI Frameworks & System Trees -->
+  <project name="android_frameworks_base" path="frameworks/base" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_frameworks_hardware_interfaces" path="frameworks/hardware/interfaces" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_system_sepolicy" path="system/sepolicy" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_system_tools_hidl" path="system/tools/hidl" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_system_vold" path="system/vold" remote="fmiui" revision="lineage-24.0" />
+
+  <!-- FMIUI External Dependencies -->
+  <project name="android_external_skia" path="external/skia" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_external_libjxl" path="external/libjxl" remote="fmiui" revision="lineage-24.0" />
+  <project name="android_external_dng_sdk" path="external/dng_sdk" remote="fmiui" revision="lineage-24.0" />
+</manifest>
